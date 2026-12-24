@@ -1,0 +1,5 @@
+model,N,completed,valid,max_abs_reference_diff,max_abs_target_estimate_diff,max_abs_target_SE_diff,max_abs_fit_diff,web_rejections,native_rejections
+besem,2500,1,1,5.553690000104083e-07,0.0,0.0,0.0,,
+esem,500,1,1,2.8154999999929937e-08,0.0,0.0,0.0,,
+invariance,500,1,1,0.0,,,0,0,0
+second,500,1,1,0.0,0.0,0.0,0.0,,

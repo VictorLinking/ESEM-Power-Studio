@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the version of ESEMpower used in your research."
+title: "ESEMpower: Monte Carlo sample size planning for exploratory structural equation modeling"
+type: software
+authors:
+  - family-names: Campos
+    given-names: Victor Linking Magalhães
+    orcid: "https://orcid.org/0000-0002-1162-3137"
+version: 0.12.0
+license: AGPL-3.0-only
